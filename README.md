@@ -24,3 +24,5 @@ The **`Documentation/`** folder contains the **ERD diagram** and the full **proj
 
 ---
 🎓 University project — Database Systems.
+
+<!-- updated: 2026-12-25 15:28:19 -->
